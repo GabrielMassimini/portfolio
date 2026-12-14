@@ -1,8 +1,7 @@
 "use client";
 
 import dynamic from "next/dynamic";
-import Image from "next/image";
-import { useCallback, useEffect, useRef, useState } from "react";
+import { useCallback, useEffect, useRef, useState, type ReactNode } from "react";
 import { useLocale } from "@/i18n/LocaleProvider";
 import { useCan3D, useLowPower } from "@/lib/device";
 import type { Aim, SceneApi } from "./AvatarScene";
@@ -24,7 +23,7 @@ const SPOTS: Record<string, [number, number]> = {
 // Área do avatar no hero. Mostra a imagem estática primeiro e troca pelo 3D quando ele carrega.
 // Ao sair do topo, o boneco vira uma bolinha que acompanha o scroll e muda de lugar a cada seção;
 // ao voltar ao topo, ele volta para o hero. Em celular fraco ou com "reduzir movimento", fica só a imagem.
-export function HeroVisual() {
+export function HeroVisual({ fallback }: { fallback: ReactNode }) {
   const { t } = useLocale();
   const can3D = useCan3D();
   const low = useLowPower();
@@ -33,6 +32,7 @@ export function HeroVisual() {
   const aim = useRef<Aim>({ x: 0, y: 0 });
   const api = useRef<SceneApi | null>(null);
   const [ready, setReady] = useState(false);
+  const [start3D, setStart3D] = useState(false);
   const [visible, setVisible] = useState(true);
   const [docked, setDocked] = useState(false);
   const [dockLeft, setDockLeft] = useState(false);
@@ -62,7 +62,11 @@ export function HeroVisual() {
   // a cabeça segue o mouse em qualquer lugar da página; parado, ele olha em volta sozinho.
   // Rolando a página, ele olha para baixo (ou para cima, se a pessoa sobe).
   useEffect(() => {
-    let last = performance.now(), lastY = window.scrollY, vel = 0, raf = 0, prev = performance.now();
+    let last = performance.now(),
+      lastY = window.scrollY,
+      vel = 0,
+      raf = 0,
+      prev = performance.now();
     const mouse = { x: 0, y: 0 };
     const onMove = (e: PointerEvent) => {
       const el = stage.current;
@@ -96,6 +100,20 @@ export function HeroVisual() {
     };
   }, []);
 
+  // o 3D (three.js + modelo) só começa a baixar depois que a página carregou e o navegador ficou livre,
+  // para não disputar banda e processador com a primeira tela
+  useEffect(() => {
+    if (!can3D) return;
+    const go = () => setStart3D(true);
+    // requestIdleCallback ainda não existe no Safari: lá usamos um atraso simples
+    if (typeof window.requestIdleCallback === "function") {
+      const id = window.requestIdleCallback(go, { timeout: 2500 });
+      return () => window.cancelIdleCallback(id);
+    }
+    const timer = window.setTimeout(go, 1200);
+    return () => window.clearTimeout(timer);
+  }, [can3D]);
+
   // pausa o 3D quando ele não está na tela (economiza bateria e processador)
   useEffect(() => {
     const el = stage.current;
@@ -108,7 +126,9 @@ export function HeroVisual() {
   // acopla no canto quando o topo sai da tela e passeia de seção em seção
   useEffect(() => {
     if (!ready) return;
-    let current = "numeros", queued = false, isDocked = false;
+    let current = "numeros",
+      queued = false,
+      isDocked = false;
     const said = new Set<string>();
     let pending: number | undefined;
 
@@ -118,7 +138,9 @@ export function HeroVisual() {
       if (!el) return;
       const [fx, fy] = SPOTS[id] ?? [1, 1];
       const small = window.innerWidth < 860;
-      const size = small ? 92 : 132, pad = small ? 14 : 22, top = 80;
+      const size = small ? 92 : 132,
+        pad = small ? 14 : 22,
+        top = 80;
       el.style.setProperty("--dx", `${pad + fx * (window.innerWidth - size - pad * 2)}px`);
       el.style.setProperty("--dy", `${top + fy * (window.innerHeight - size - pad - top)}px`);
       setDockLeft(fx < 0.5);
@@ -197,20 +219,20 @@ export function HeroVisual() {
   return (
     <div ref={holder} className="relative size-full">
       {/* halo atrás do avatar */}
-      <div className="absolute left-1/2 top-[46%] aspect-square w-[78%] -translate-x-1/2 -translate-y-1/2 rounded-full bg-[radial-gradient(circle,rgb(47_109_255/0.35),rgb(47_109_255/0.08)_45%,transparent_70%)]" aria-hidden="true" />
-      <div className="absolute left-1/2 top-[46%] aspect-square w-[66%] -translate-x-1/2 -translate-y-1/2 animate-[spin_40s_linear_infinite] rounded-full border border-dashed border-orange/30" aria-hidden="true" />
-
-      <Image
-        src="/img/avatar.png"
-        alt={can3D ? "" : t.a11y.avatar}
-        fill
-        priority
-        sizes="(min-width: 1024px) 45vw, 90vw"
-        className={`object-contain object-bottom transition-opacity duration-700 ${ready ? "opacity-0" : "opacity-100"}`}
+      <div
+        className="absolute left-1/2 top-[46%] aspect-square w-[78%] -translate-x-1/2 -translate-y-1/2 rounded-full bg-[radial-gradient(circle,rgb(47_109_255/0.35),rgb(47_109_255/0.08)_45%,transparent_70%)]"
+        aria-hidden="true"
+      />
+      <div
+        className="absolute left-1/2 top-[46%] aspect-square w-[66%] -translate-x-1/2 -translate-y-1/2 animate-[spin_40s_linear_infinite] rounded-full border border-dashed border-orange/30"
+        aria-hidden="true"
       />
 
+      {/* imagem estática (vem pronta do servidor); some quando o 3D fica pronto */}
+      <div className={`absolute inset-0 transition-opacity duration-700 ${ready ? "opacity-0" : "opacity-100"}`}>{fallback}</div>
+
       <div ref={stage} className={docked ? "avatar-dock" : "absolute inset-0"} data-left={dockLeft || undefined}>
-        {can3D && (
+        {can3D && start3D && (
           <button
             type="button"
             aria-label={t.a11y.avatar}

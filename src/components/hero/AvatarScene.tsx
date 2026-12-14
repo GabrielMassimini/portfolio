@@ -65,10 +65,13 @@ function Avatar({ aim, low, onLoaded }: { aim: MutableRefObject<Aim>; low: boole
 function makeParticles(count: number) {
   let seed = 7;
   const rand = () => ((seed = (seed * 16807) % 2147483647) - 1) / 2147483646;
-  const pos = new Float32Array(count * 3), col = new Float32Array(count * 3);
-  const blue = new THREE.Color("#6d9bff"), orange = new THREE.Color("#ff9a4d");
+  const pos = new Float32Array(count * 3),
+    col = new Float32Array(count * 3);
+  const blue = new THREE.Color("#6d9bff"),
+    orange = new THREE.Color("#ff9a4d");
   for (let i = 0; i < count; i++) {
-    const a = rand() * Math.PI * 2, r = 1.5 + rand() * 1.8;
+    const a = rand() * Math.PI * 2,
+      r = 1.5 + rand() * 1.8;
     pos.set([Math.cos(a) * r, 1.6 + rand() * 2.9, Math.sin(a) * r - 0.8], i * 3);
     col.set((rand() < 0.7 ? blue : orange).toArray(), i * 3);
   }
