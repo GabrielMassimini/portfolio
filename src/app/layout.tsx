@@ -2,6 +2,7 @@ import type { Metadata, Viewport } from "next";
 import type { ReactNode } from "react";
 import { display, mono, sans } from "./fonts";
 import { ThemeProvider } from "@/components/providers/ThemeProvider";
+import { LocaleProvider } from "@/i18n/LocaleProvider";
 import "./globals.css";
 
 // Metadados básicos. Open Graph completo, sitemap e robots entram na fase de revisão (SEO).
@@ -20,7 +21,9 @@ export default function RootLayout({ children }: { children: ReactNode }) {
     // suppressHydrationWarning: o next-themes muda a classe do <html> antes do React assumir a página
     <html lang="pt-BR" suppressHydrationWarning className={`${display.variable} ${sans.variable} ${mono.variable}`}>
       <body className="min-h-screen antialiased">
-        <ThemeProvider>{children}</ThemeProvider>
+        <ThemeProvider>
+          <LocaleProvider>{children}</LocaleProvider>
+        </ThemeProvider>
       </body>
     </html>
   );
