@@ -75,6 +75,7 @@ export const pt = {
     title: "Coisas que construí e coloquei no ar.",
     hint: "Role para ver os próximos →",
     demo: "Ver demo",
+    open: "Abrir ↗",
     code: "Código",
     highlights: "Destaques",
   },

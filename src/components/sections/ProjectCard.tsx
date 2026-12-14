@@ -14,7 +14,7 @@ export function ProjectCard({ project, index, total }: { project: Project; index
 
   return (
     <article className="project-card flex h-full flex-col overflow-hidden rounded-3xl border border-line bg-surface lg:grid lg:grid-cols-[1.1fr_1fr]">
-      <div className="relative aspect-[16/10] overflow-hidden border-b border-line bg-surface-2 lg:aspect-auto lg:border-b-0 lg:border-r">
+      <div data-cursor={t.projects.open} className="relative aspect-[16/10] overflow-hidden border-b border-line bg-surface-2 lg:aspect-auto lg:border-b-0 lg:border-r">
         <Image
           src={project.image.src}
           alt={p.imageAlt}

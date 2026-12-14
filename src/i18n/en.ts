@@ -77,6 +77,7 @@ export const en: Dictionary = {
     title: "Things I built and shipped.",
     hint: "Keep scrolling for more →",
     demo: "Live demo",
+    open: "Open ↗",
     code: "Code",
     highlights: "Highlights",
   },
