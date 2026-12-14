@@ -1,0 +1,101 @@
+@import "tailwindcss";
+
+/* O tema claro é ligado pela classe .light no <html> (next-themes). O escuro é o padrão. */
+@custom-variant light (&:where(.light, .light *));
+
+/* ---------- Tokens de cor ----------
+   Escuro (padrão): azul profundo como base e laranja como destaque.
+   Claro: mesmo desenho, com o laranja de texto mais escuro para manter contraste AA no branco. */
+:root {
+  --bg: #070b16;
+  --surface: #0c1326;
+  --surface-2: #111b35;
+  --line: rgb(160 185 255 / 0.12);
+  --line-strong: rgb(160 185 255 / 0.24);
+  --text: #eaf0fb;
+  --muted: #9aa8c7;
+  --blue: #2f6dff;
+  --blue-soft: #6d9bff;
+  --orange: #ff7a1a;
+  --orange-text: #ffa25c;
+  --on-orange: #0b0b0b;
+  color-scheme: dark;
+}
+
+.light {
+  --bg: #f5f7fc;
+  --surface: #ffffff;
+  --surface-2: #eaf0fb;
+  --line: rgb(11 18 36 / 0.1);
+  --line-strong: rgb(11 18 36 / 0.2);
+  --text: #0b1224;
+  --muted: #4b5876;
+  --blue: #2257e6;
+  --blue-soft: #2257e6;
+  --orange: #ff7a1a;
+  --orange-text: #b8460a;
+  --on-orange: #0b0b0b;
+  color-scheme: light;
+}
+
+/* ---------- Tema do Tailwind ----------
+   Gera classes como bg-bg, text-muted, border-line, font-display, font-mono. */
+@theme inline {
+  --color-bg: var(--bg);
+  --color-surface: var(--surface);
+  --color-surface-2: var(--surface-2);
+  --color-line: var(--line);
+  --color-line-strong: var(--line-strong);
+  --color-text: var(--text);
+  --color-muted: var(--muted);
+  --color-blue: var(--blue);
+  --color-blue-soft: var(--blue-soft);
+  --color-orange: var(--orange);
+  --color-orange-text: var(--orange-text);
+  --color-on-orange: var(--on-orange);
+
+  --font-display: var(--font-display), ui-sans-serif, system-ui, sans-serif;
+  --font-sans: var(--font-sans), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-mono), ui-monospace, monospace;
+}
+
+@layer base {
+  html {
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: var(--font-sans);
+    transition: background-color 0.3s, color 0.3s;
+  }
+  ::selection {
+    background: var(--orange);
+    color: var(--on-orange);
+  }
+  :focus-visible {
+    outline: 2px solid var(--orange);
+    outline-offset: 3px;
+    border-radius: 6px;
+  }
+}
+
+/* Grade de fundo bem marcada (estilo editorial/tech) */
+@utility bg-grid {
+  background-image:
+    linear-gradient(var(--line) 1px, transparent 1px),
+    linear-gradient(90deg, var(--line) 1px, transparent 1px);
+  background-size: 72px 72px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
