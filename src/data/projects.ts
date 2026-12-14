@@ -87,7 +87,7 @@ export const projects: Project[] = [
     id: "apuracao-aberta",
     image: { src: "/projects/eleicoes.jpg", width: 800, height: 506 },
     stack: ["Next.js", "React", "TypeScript", "Tailwind", "MapLibre GL", "Zod", "Vitest"],
-    // TODO: link da demo do painel das eleições (pedir ao Gabriel)
+    // sem demo por enquanto: o painel ainda não foi publicado (o README do projeto diz "preencher após o deploy")
     links: { code: "https://github.com/GabrielMassimini/eleicoes-2026" },
     text: {
       pt: {
@@ -118,7 +118,7 @@ export const projects: Project[] = [
     id: "masspay",
     image: { src: "/projects/masspay.jpg", width: 800, height: 500 },
     stack: ["Java", "Spring Boot", "Oracle", "React", "TypeScript"],
-    links: { code: "https://github.com/GabrielMassimini/masspay" },
+    links: { demo: "https://gabrielmassimini.github.io/masspay/", code: "https://github.com/GabrielMassimini/masspay" },
     text: {
       pt: {
         type: "Fintech · FIAP",
@@ -149,7 +149,7 @@ export const projects: Project[] = [
     id: "estante-games",
     image: { src: "/projects/estante.jpg", width: 1280, height: 900 },
     stack: ["React", "TypeScript", "Tailwind", "Vite"],
-    links: { code: "https://github.com/GabrielMassimini/estante-de-games" },
+    links: { demo: "https://gabrielmassimini.github.io/estante-de-games/", code: "https://github.com/GabrielMassimini/estante-de-games" },
     text: {
       pt: {
         type: "Front-end · React",
@@ -171,7 +171,7 @@ export const projects: Project[] = [
     id: "sorteador",
     image: { src: "/projects/sorteador.jpg", width: 800, height: 455 },
     stack: ["JavaScript", "HTML", "CSS"],
-    links: { code: "https://github.com/GabrielMassimini/sorteador-de-times" },
+    links: { demo: "https://gabrielmassimini.github.io/sorteador-de-times/", code: "https://github.com/GabrielMassimini/sorteador-de-times" },
     text: {
       pt: {
         type: "Algoritmos · JavaScript",
