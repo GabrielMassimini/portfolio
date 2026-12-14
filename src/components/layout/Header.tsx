@@ -5,11 +5,16 @@ import { useLocale } from "@/i18n/LocaleProvider";
 import { sections } from "@/data/site";
 import { LangToggle } from "@/components/ui/LangToggle";
 import { ThemeToggle } from "@/components/ui/ThemeToggle";
+import dynamic from "next/dynamic";
+
+// o menu animado do celular só é baixado quando for aberto pela primeira vez
+const MobileMenu = dynamic(() => import("./MobileMenu"), { ssr: false });
 
 // Barra fixa no topo: logo, links das seções, idioma e tema. No celular, os links viram um menu.
 export function Header() {
   const { t } = useLocale();
   const [open, setOpen] = useState(false);
+  const [menuLoaded, setMenuLoaded] = useState(false);
   const [scrolled, setScrolled] = useState(false);
 
   useEffect(() => {
@@ -41,7 +46,10 @@ export function Header() {
           <ul className="flex items-center gap-1">
             {sections.map((id) => (
               <li key={id}>
-                <a href={`#${id}`} className="rounded-full px-3.5 py-2 text-sm text-muted transition-colors hover:bg-surface-2 hover:text-text">
+                <a
+                  href={`#${id}`}
+                  className="rounded-full px-3.5 py-2 text-sm text-muted transition-colors hover:bg-surface-2 hover:text-text"
+                >
                   {labels[id]}
                 </a>
               </li>
@@ -58,7 +66,10 @@ export function Header() {
             aria-expanded={open}
             aria-controls="menu-mobile"
             aria-label={open ? t.a11y.menuClose : t.a11y.menuOpen}
-            onClick={() => setOpen((v) => !v)}
+            onClick={() => {
+              setMenuLoaded(true);
+              setOpen((v) => !v);
+            }}
           >
             <span className="relative block h-3 w-4">
               <span className={`absolute left-0 h-0.5 w-4 bg-text transition-transform ${open ? "top-1.5 rotate-45" : "top-0"}`} />
@@ -68,17 +79,14 @@ export function Header() {
         </div>
       </div>
 
-      <nav id="menu-mobile" aria-label={t.a11y.sections} hidden={!open} className="border-t border-line bg-bg/95 backdrop-blur-md md:hidden">
-        <ul className="mx-auto flex max-w-6xl flex-col px-5 py-3">
-          {sections.map((id) => (
-            <li key={id}>
-              <a href={`#${id}`} onClick={() => setOpen(false)} className="block rounded-xl px-3 py-3 text-base text-text hover:bg-surface-2">
-                {labels[id]}
-              </a>
-            </li>
-          ))}
-        </ul>
-      </nav>
+      {menuLoaded && (
+        <MobileMenu
+          open={open}
+          label={t.a11y.sections}
+          items={sections.map((id) => ({ id, label: labels[id] }))}
+          onPick={() => setOpen(false)}
+        />
+      )}
     </header>
   );
 }

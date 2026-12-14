@@ -1,37 +1,21 @@
 "use client";
 
-import { motion, useMotionValue, useSpring } from "framer-motion";
-import { useRef, type ComponentProps } from "react";
-import { useMedia } from "@/lib/device";
+import type { ComponentProps, PointerEvent } from "react";
+import { fineMotion } from "@/lib/pointer";
 import { Button } from "./Button";
 
 // Botão "magnético": quando o mouse chega perto, ele é puxado levemente na direção do cursor
-// e volta com efeito de mola ao sair. Só funciona com mouse e sem "reduzir movimento".
+// e volta com efeito de mola ao sair (a mola é a curva da transição em CSS, .magnetic em globals.css).
 export function MagneticButton({ strength = 0.3, ...props }: ComponentProps<typeof Button> & { strength?: number }) {
-  const fine = useMedia("(hover: hover) and (pointer: fine)");
-  const reduced = useMedia("(prefers-reduced-motion: reduce)");
-  const ref = useRef<HTMLSpanElement>(null);
-  const x = useSpring(useMotionValue(0), { stiffness: 220, damping: 15, mass: 0.4 });
-  const y = useSpring(useMotionValue(0), { stiffness: 220, damping: 15, mass: 0.4 });
-  const on = fine && !reduced;
-
+  function move(e: PointerEvent<HTMLSpanElement>) {
+    if (!fineMotion()) return;
+    const el = e.currentTarget,
+      r = el.getBoundingClientRect();
+    el.style.transform = `translate(${(e.clientX - (r.left + r.width / 2)) * strength}px, ${(e.clientY - (r.top + r.height / 2)) * strength * 1.3}px)`;
+  }
   return (
-    <motion.span
-      ref={ref}
-      className="inline-flex"
-      style={{ x, y }}
-      onPointerMove={(e) => {
-        if (!on || !ref.current) return;
-        const r = ref.current.getBoundingClientRect();
-        x.set((e.clientX - (r.left + r.width / 2)) * strength);
-        y.set((e.clientY - (r.top + r.height / 2)) * strength * 1.3);
-      }}
-      onPointerLeave={() => {
-        x.set(0);
-        y.set(0);
-      }}
-    >
+    <span className="magnetic inline-flex" onPointerMove={move} onPointerLeave={(e) => (e.currentTarget.style.transform = "")}>
       <Button {...props} />
-    </motion.span>
+    </span>
   );
 }

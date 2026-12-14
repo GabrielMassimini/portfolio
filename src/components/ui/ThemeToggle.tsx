@@ -8,7 +8,11 @@ import { useSyncExternalStore } from "react";
 export function ThemeToggle({ labels }: { labels: { toLight: string; toDark: string } }) {
   const { resolvedTheme, setTheme } = useTheme();
   // true só no navegador; no servidor (e na 1ª renderização) é false
-  const mounted = useSyncExternalStore(() => () => {}, () => true, () => false);
+  const mounted = useSyncExternalStore(
+    () => () => {},
+    () => true,
+    () => false,
+  );
 
   const isDark = !mounted || resolvedTheme !== "light";
   const label = isDark ? labels.toLight : labels.toDark;

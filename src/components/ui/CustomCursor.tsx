@@ -23,7 +23,11 @@ export function CustomCursor() {
   useEffect(() => {
     if (!enabled) return;
     document.documentElement.classList.add("has-cursor");
-    let mx = innerWidth / 2, my = innerHeight / 2, rx = mx, ry = my, raf = 0;
+    let mx = innerWidth / 2,
+      my = innerHeight / 2,
+      rx = mx,
+      ry = my,
+      raf = 0;
 
     const move = (e: PointerEvent) => {
       mx = e.clientX;
