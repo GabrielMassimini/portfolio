@@ -30,8 +30,7 @@ export const projects: Project[] = [
       pt: {
         type: "IA aplicada · Segurança",
         name: "Radar de Golpes IA",
-        summary:
-          "Analisa anúncios, mensagens e prints e devolve o risco de golpe, citando o trecho que comprova cada sinal.",
+        summary: "Analisa anúncios, mensagens e prints e devolve o risco de golpe, citando o trecho que comprova cada sinal.",
         highlights: [
           "Regras automáticas + LLM com saída estruturada (Pydantic)",
           "Prompts versionados e avaliação de prompts e modelos",
@@ -42,8 +41,7 @@ export const projects: Project[] = [
       en: {
         type: "Applied AI · Security",
         name: "Scam Radar AI",
-        summary:
-          "Analyzes listings, messages and screenshots and returns the scam risk, quoting the excerpt that proves each signal.",
+        summary: "Analyzes listings, messages and screenshots and returns the scam risk, quoting the excerpt that proves each signal.",
         highlights: [
           "Automatic rules + LLM with structured output (Pydantic)",
           "Versioned prompts and prompt and model evaluation",
@@ -95,8 +93,7 @@ export const projects: Project[] = [
       pt: {
         type: "Dados · Full stack",
         name: "Apuração Aberta – Painel das Eleições 2026",
-        summary:
-          "Resultados oficiais de Presidente a deputado estadual, nos 27 estados e 5.571 municípios.",
+        summary: "Resultados oficiais de Presidente a deputado estadual, nos 27 estados e 5.571 municípios.",
         highlights: [
           "Pipeline que valida mais de 27 mil consultas ao TSE",
           "Mapas clicáveis e cerca de 20 mil páginas de candidatos",
@@ -107,8 +104,7 @@ export const projects: Project[] = [
       en: {
         type: "Data · Full stack",
         name: "Apuração Aberta – Brazil Elections 2026 Dashboard",
-        summary:
-          "Official results from President to state representatives, across all 27 states and 5,571 municipalities.",
+        summary: "Official results from President to state representatives, across all 27 states and 5,571 municipalities.",
         highlights: [
           "Pipeline that validates more than 27,000 queries to the electoral court (TSE)",
           "Clickable maps and about 20,000 candidate pages",
@@ -127,8 +123,7 @@ export const projects: Project[] = [
       pt: {
         type: "Fintech · FIAP",
         name: "MassPay – Fintech",
-        summary:
-          "Fintech fictícia do curso da FIAP: API REST em Java com Spring Boot, banco Oracle e front-end em React e TypeScript.",
+        summary: "Fintech fictícia do curso da FIAP: API REST em Java com Spring Boot, banco Oracle e front-end em React e TypeScript.",
         highlights: [
           "API REST em Java com Spring Boot e banco Oracle",
           "Dashboard de conta, fluxo de caixa, gastos, transações e limites",
