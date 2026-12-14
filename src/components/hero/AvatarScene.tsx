@@ -111,6 +111,7 @@ export default function AvatarScene({ aim, docked, low, active, onReady }: Props
   return (
     <Canvas
       frameloop={active ? "always" : "never"}
+      resize={{ offsetSize: true, scroll: false }}
       dpr={[1, low ? 1.5 : 2]}
       gl={{ antialias: !low, alpha: true, powerPreference: "high-performance" }}
       camera={{ fov: 30, near: 0.1, far: 100, position: [0, 3, 9] }}

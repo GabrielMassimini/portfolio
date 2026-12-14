@@ -35,6 +35,14 @@ export const pt = {
     bubble: "Oi! Clica em mim 👋",
     lines: ["Bora automatizar isso? ⚙️", "GG! 🎮", "Café + código ☕", "Já testou o Radar de Golpes?", "Deploy feito! 🚀"],
     home: "De volta ao início! 🏠",
+    sectionLines: {
+      sobre: "Da comunicação para o código!",
+      "o-que-eu-faco": "IA, automação e código 💻",
+      projetos: "Testa o Radar de Golpes!",
+      trajetoria: "3 anos de comunicação em tech",
+      stack: "Minhas ferramentas 🛠️",
+      contato: "Bora conversar? 📬",
+    } as Record<string, string>,
   },
   stats: {
     label: "Números",

@@ -37,6 +37,14 @@ export const en: Dictionary = {
     bubble: "Hi! Click me 👋",
     lines: ["Shall we automate that? ⚙️", "GG! 🎮", "Coffee + code ☕", "Tried the Scam Radar yet?", "Shipped it! 🚀"],
     home: "Back home! 🏠",
+    sectionLines: {
+      sobre: "From comms to code!",
+      "o-que-eu-faco": "AI, automation and code 💻",
+      projetos: "Try the Scam Radar!",
+      trajetoria: "3 years of tech comms",
+      stack: "My toolbox 🛠️",
+      contato: "Let's talk? 📬",
+    },
   },
   stats: {
     label: "Numbers",
