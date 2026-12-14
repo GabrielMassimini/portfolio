@@ -17,13 +17,13 @@ const icons: Record<string, React.ReactNode> = {
   sec: <path d="M12 2 4 5v6c0 5 3.4 9.4 8 11 4.6-1.6 8-6 8-11V5l-8-3Zm0 6a2.5 2.5 0 0 1 1 4.8V16h-2v-3.2A2.5 2.5 0 0 1 12 8Z" />,
 };
 
-// Cards das áreas em que atuo. Cibersegurança aparece com o selo "em estudo".
+// Cards das áreas em que atuo: IA aplicada e cibersegurança (com o selo "em estudo") em destaque na primeira linha.
 export function Services({ t }: { t: Dictionary }) {
   return (
     <Section id="o-que-eu-faco" index="02" kicker={t.services.kicker} title={t.services.title}>
       <ul className="grid gap-4 sm:grid-cols-2 lg:grid-cols-6">
         {t.services.items.map((s, i) => (
-          <li key={s.id} className={i < 3 ? "lg:col-span-2" : "lg:col-span-3"}>
+          <li key={s.id} className={i < 2 ? "lg:col-span-3" : "lg:col-span-2"}>
             <TiltCard className="h-full p-7">
               <div className="mb-6 flex items-center justify-between">
                 <span
