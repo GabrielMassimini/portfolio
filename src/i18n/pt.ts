@@ -1,9 +1,9 @@
 // Textos em português. É o idioma padrão e define o "formato" que o inglês precisa seguir.
 export const pt = {
   meta: {
-    title: "Gabriel Massimini · Tecnologia | IA Aplicada, Automação e Desenvolvimento",
+    title: "Gabriel Massimini · Tecnologia | IA Aplicada e Cibersegurança",
     description:
-      "Portfólio de Gabriel Massimini: IA aplicada, automação e desenvolvimento, com base em 3 anos de comunicação para clientes de tecnologia como Intel e Grupo OLX.",
+      "Portfólio de Gabriel Massimini: IA aplicada e cibersegurança, com base em 3 anos de comunicação para clientes de tecnologia como Intel e Grupo OLX.",
     ogAlt: "Gabriel Massimini: avatar 3D e o título do portfólio",
   },
   a11y: {
@@ -29,9 +29,9 @@ export const pt = {
   hero: {
     kicker: "Disponível para estágio, trainee e júnior",
     name: "Gabriel Massimini",
-    title: "Tecnologia | IA Aplicada, Automação e Desenvolvimento",
+    title: "Tecnologia | IA Aplicada e Cibersegurança",
     pitch:
-      "Uso IA para transformar processos manuais em sistemas que funcionam sozinhos, com a clareza de quem passou 3 anos traduzindo tecnologia para pessoas.",
+      "Uso IA para automatizar processos e identificar golpes digitais, e estudo cibersegurança para construir sistemas mais seguros, com a clareza de quem passou 3 anos traduzindo tecnologia para pessoas.",
     ctaProjects: "Ver projetos",
     ctaCv: "Baixar currículo",
     scroll: "Role para explorar",
@@ -40,7 +40,7 @@ export const pt = {
     home: "De volta ao início! 🏠",
     sectionLines: {
       sobre: "Da comunicação para o código!",
-      "o-que-eu-faco": "IA, automação e código 💻",
+      "o-que-eu-faco": "IA e segurança 🔐",
       projetos: "Testa o Radar de Golpes!",
       trajetoria: "3 anos de comunicação em tech",
       stack: "Minhas ferramentas 🛠️",
@@ -59,13 +59,13 @@ export const pt = {
     kicker: "Sobre",
     title: "Da comunicação para a tecnologia, sem largar o que me diferencia.",
     paragraphs: [
-      "Sou formado em Comunicação (Jornalismo) pelo Mackenzie e estudo Análise e Desenvolvimento de Sistemas na FIAP, com previsão de conclusão em dezembro de 2027. Estou em transição para Tecnologia, com foco em IA aplicada.",
+      "Sou formado em Comunicação (Jornalismo) pelo Mackenzie e estudo Análise e Desenvolvimento de Sistemas na FIAP, com previsão de conclusão em dezembro de 2027. Estou em transição para Tecnologia, com foco em IA aplicada e cibersegurança.",
       "Na comunicação, atendo há 3 anos clientes de tecnologia e inovação, como Intel e Grupo OLX, traduzindo temas técnicos para diferentes públicos. É essa ponte entre o técnico e as pessoas que eu levo para cada projeto que construo.",
     ],
     facts: [
       { k: "Formação", v: "Jornalismo · Mackenzie" },
       { k: "Estudando", v: "ADS · FIAP (dez/2027)" },
-      { k: "Foco", v: "IA aplicada, automação e desenvolvimento" },
+      { k: "Foco", v: "IA aplicada e cibersegurança" },
       { k: "Idiomas", v: "Português, inglês avançado, espanhol básico" },
     ],
   },
@@ -79,6 +79,13 @@ export const pt = {
         title: "IA aplicada",
         text: "Engenharia de prompt, APIs de LLM, agentes e avaliação de prompts e modelos.",
         tags: ["Prompts", "LLMs", "Agentes", "Avaliação"],
+      },
+      {
+        id: "sec",
+        title: "Cibersegurança",
+        text: "Redes, Linux e vulnerabilidades web (OWASP Top 10), no bootcamp DIO + Santander de IA e Cibersegurança e nos cursos da Alura. Na prática, IA aplicada à detecção de golpes no Radar de Golpes IA.",
+        tags: ["Redes", "Linux", "OWASP"],
+        studying: true,
       },
       {
         id: "auto",
@@ -97,13 +104,6 @@ export const pt = {
         title: "Comunicação",
         text: "A ponte entre o técnico e o negócio: explicar, convencer e alinhar pessoas.",
         tags: ["Imprensa", "Porta-vozes", "Clareza"],
-      },
-      {
-        id: "sec",
-        title: "Cibersegurança",
-        text: "Redes, Linux e vulnerabilidades web (OWASP Top 10), em cursos da Alura e do bootcamp DIO + Santander.",
-        tags: ["Redes", "Linux", "OWASP"],
-        studying: true,
       },
     ],
   },
@@ -148,7 +148,7 @@ export const pt = {
         when: "2026 – 2027",
         org: "FIAP + projetos de IA",
         role: "Análise e Desenvolvimento de Sistemas",
-        text: "A formação técnica caminhando junto com os projetos de IA e automação publicados no GitHub.",
+        text: "A formação técnica caminhando junto com os projetos de IA publicados no GitHub e os estudos de cibersegurança.",
       },
     ],
   },
@@ -157,6 +157,7 @@ export const pt = {
     title: "Ferramentas do dia a dia.",
     groups: [
       { title: "IA", items: ["Claude", "OpenAI", "Gemini", "Claude Code", "Engenharia de prompt"] },
+      { title: "Segurança (em estudo)", items: ["Redes", "Linux", "OWASP Top 10"] },
       { title: "Automação", items: ["n8n", "Make", "Zapier", "Telegram", "Google Sheets"] },
       { title: "Front-end", items: ["HTML", "CSS", "Tailwind CSS", "JavaScript", "TypeScript", "React", "Next.js", "Vue"] },
       { title: "Back-end e banco", items: ["Java", "Spring Boot", "Python", "FastAPI", "Node.js", "SQL", "Oracle"] },
@@ -171,7 +172,7 @@ export const pt = {
   contact: {
     kicker: "Contato",
     title: "Bora conversar?",
-    text: "Estou aberto a estágio, trainee e vagas júnior em IA aplicada, automação e desenvolvimento.",
+    text: "Estou aberto a estágio, trainee e vagas júnior em IA aplicada e cibersegurança.",
     copy: "Copiar e-mail",
     copied: "E-mail copiado!",
     cv: "Baixar currículo",

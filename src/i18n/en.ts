@@ -3,9 +3,9 @@ import type { Dictionary } from "./pt";
 // Textos em inglês. O tipo Dictionary garante que nenhuma chave do português fique sem tradução.
 export const en: Dictionary = {
   meta: {
-    title: "Gabriel Massimini · Technology | Applied AI, Automation and Development",
+    title: "Gabriel Massimini · Technology | Applied AI and Cybersecurity",
     description:
-      "Gabriel Massimini's portfolio: applied AI, automation and development, built on 3 years of communications for tech clients like Intel and Grupo OLX.",
+      "Gabriel Massimini's portfolio: applied AI and cybersecurity, built on 3 years of communications for tech clients like Intel and Grupo OLX.",
     ogAlt: "Gabriel Massimini: 3D avatar and the portfolio title",
   },
   a11y: {
@@ -31,9 +31,9 @@ export const en: Dictionary = {
   hero: {
     kicker: "Open to internship, trainee and junior roles",
     name: "Gabriel Massimini",
-    title: "Technology | Applied AI, Automation and Development",
+    title: "Technology | Applied AI and Cybersecurity",
     pitch:
-      "I use AI to turn manual processes into systems that run on their own, with the clarity of someone who spent 3 years translating technology for people.",
+      "I use AI to automate processes and spot online scams, and I study cybersecurity to build safer systems, with the clarity of someone who spent 3 years translating technology for people.",
     ctaProjects: "See projects",
     ctaCv: "Download résumé",
     scroll: "Scroll to explore",
@@ -42,7 +42,7 @@ export const en: Dictionary = {
     home: "Back home! 🏠",
     sectionLines: {
       sobre: "From comms to code!",
-      "o-que-eu-faco": "AI, automation and code 💻",
+      "o-que-eu-faco": "AI and security 🔐",
       projetos: "Try the Scam Radar!",
       trajetoria: "3 years of tech comms",
       stack: "My toolbox 🛠️",
@@ -61,13 +61,13 @@ export const en: Dictionary = {
     kicker: "About",
     title: "From communications to technology, keeping what sets me apart.",
     paragraphs: [
-      "I have a degree in Communications (Journalism) from Mackenzie and I'm studying Systems Analysis and Development at FIAP, graduating in December 2027. I'm moving into technology, focused on applied AI.",
+      "I have a degree in Communications (Journalism) from Mackenzie and I'm studying Systems Analysis and Development at FIAP, graduating in December 2027. I'm moving into technology, focused on applied AI and cybersecurity.",
       "In communications, I've spent 3 years serving technology and innovation clients such as Intel and Grupo OLX, translating technical topics for different audiences. That bridge between the technical side and people is what I bring to every project I build.",
     ],
     facts: [
       { k: "Degree", v: "Journalism · Mackenzie" },
       { k: "Studying", v: "Systems Analysis · FIAP (Dec/2027)" },
-      { k: "Focus", v: "Applied AI, automation and development" },
+      { k: "Focus", v: "Applied AI and cybersecurity" },
       { k: "Languages", v: "Portuguese, advanced English, basic Spanish" },
     ],
   },
@@ -81,6 +81,13 @@ export const en: Dictionary = {
         title: "Applied AI",
         text: "Prompt engineering, LLM APIs, agents and prompt and model evaluation.",
         tags: ["Prompts", "LLMs", "Agents", "Evaluation"],
+      },
+      {
+        id: "sec",
+        title: "Cybersecurity",
+        text: "Networking, Linux and web vulnerabilities (OWASP Top 10), through the DIO + Santander AI and Cybersecurity bootcamp and Alura courses. In practice, AI applied to scam detection in Scam Radar AI.",
+        tags: ["Networking", "Linux", "OWASP"],
+        studying: true,
       },
       {
         id: "auto",
@@ -99,13 +106,6 @@ export const en: Dictionary = {
         title: "Communication",
         text: "The bridge between tech and business: explaining, persuading and aligning people.",
         tags: ["Press", "Spokespeople", "Clarity"],
-      },
-      {
-        id: "sec",
-        title: "Cybersecurity",
-        text: "Networking, Linux and web vulnerabilities (OWASP Top 10), through Alura courses and the DIO + Santander bootcamp.",
-        tags: ["Networking", "Linux", "OWASP"],
-        studying: true,
       },
     ],
   },
@@ -145,7 +145,7 @@ export const en: Dictionary = {
         when: "2026 – 2027",
         org: "FIAP + AI projects",
         role: "Systems Analysis and Development",
-        text: "Technical education moving alongside the AI and automation projects published on GitHub.",
+        text: "Technical education moving alongside the AI projects published on GitHub and cybersecurity studies.",
       },
     ],
   },
@@ -154,6 +154,7 @@ export const en: Dictionary = {
     title: "Everyday tools.",
     groups: [
       { title: "AI", items: ["Claude", "OpenAI", "Gemini", "Claude Code", "Prompt engineering"] },
+      { title: "Security (studying)", items: ["Networking", "Linux", "OWASP Top 10"] },
       { title: "Automation", items: ["n8n", "Make", "Zapier", "Telegram", "Google Sheets"] },
       { title: "Front end", items: ["HTML", "CSS", "Tailwind CSS", "JavaScript", "TypeScript", "React", "Next.js", "Vue"] },
       { title: "Back end and database", items: ["Java", "Spring Boot", "Python", "FastAPI", "Node.js", "SQL", "Oracle"] },
@@ -168,7 +169,7 @@ export const en: Dictionary = {
   contact: {
     kicker: "Contact",
     title: "Let's talk?",
-    text: "I'm open to internships, trainee programs and junior roles in applied AI, automation and development.",
+    text: "I'm open to internships, trainee programs and junior roles in applied AI and cybersecurity.",
     copy: "Copy email",
     copied: "Email copied!",
     cv: "Download résumé",

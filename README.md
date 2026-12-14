@@ -1,6 +1,6 @@
 # Portfólio · Gabriel Massimini
 
-Meu portfólio pessoal: um site de uma página, em português e inglês, para vagas de tecnologia (IA aplicada, automação e desenvolvimento), sem esconder que minha base é comunicação.
+Meu portfólio pessoal: um site de uma página, em português e inglês, para vagas de tecnologia (IA aplicada e cibersegurança), sem esconder que minha base é comunicação.
 
 No topo fica um avatar 3D meu, estilizado, que segue o mouse, pisca, pula quando recebe um clique e, ao rolar a página, vira uma bolinha que acompanha a leitura e comenta cada seção.
 
@@ -8,7 +8,7 @@ No topo fica um avatar 3D meu, estilizado, que segue o mouse, pisca, pula quando
 
 - **Hero:** nome revelado letra por letra, título, frase de posicionamento, botões "Ver projetos" e "Baixar currículo", e o avatar 3D.
 - **Números:** contadores que sobem quando entram na tela.
-- **Sobre**, **O que eu faço** (com cibersegurança marcada como "em estudo") e **Stack**, com cards que inclinam em 3D no hover.
+- **Sobre**, **O que eu faço** (IA aplicada e cibersegurança em destaque; cibersegurança marcada como "em estudo") e **Stack**, com cards que inclinam em 3D no hover.
 - **Projetos:** cena de scroll horizontal fixada no computador; lista vertical no celular.
 - **Trajetória:** linha do tempo que se desenha conforme a pessoa desce.
 - **Fora do código** e **Contato**, com o título animado letra por letra que reage ao mouse.
