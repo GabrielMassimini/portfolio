@@ -1,9 +1,10 @@
 "use client";
 
-import Image from "next/image";
 import { useLocale } from "@/i18n/LocaleProvider";
 import { site } from "@/data/site";
 import { Button } from "@/components/ui/Button";
+import { RevealText } from "@/components/ui/RevealText";
+import { HeroVisual } from "@/components/hero/HeroVisual";
 
 // Primeira dobra: nome grande, título, frase de posicionamento, botões e o avatar.
 export function Hero() {
@@ -21,7 +22,7 @@ export function Hero() {
           </p>
 
           <h1 id="hero-title" className="font-display text-[clamp(3rem,9vw,6.5rem)] font-bold leading-[0.95] tracking-[-0.04em]">
-            {t.hero.name}
+            <RevealText text={t.hero.name} trigger="mount" delay={0.15} />
             <span className="text-orange">.</span>
           </h1>
 
@@ -40,14 +41,7 @@ export function Hero() {
         </div>
 
         <div className="relative order-1 h-[46svh] min-h-[320px] lg:order-2 lg:h-[72svh]">
-          <Image
-            src="/img/avatar.png"
-            alt=""
-            fill
-            priority
-            sizes="(min-width: 1024px) 45vw, 90vw"
-            className="object-contain object-bottom"
-          />
+          <HeroVisual />
         </div>
       </div>
 
