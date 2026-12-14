@@ -21,7 +21,7 @@ export function RevealText({ text, className = "", delay = 0, stagger = 0.035, t
   const anim = trigger === "mount" ? { animate: "show" } : { whileInView: "show", viewport: { once: true, margin: "-10% 0px" } };
 
   return (
-    <motion.span className={className} initial={reduced ? false : "hidden"} {...anim}>
+    <motion.span key={text} className={className} initial={reduced ? false : "hidden"} {...anim}>
       <span className="sr-only">{text}</span>
       {words.map((w, wi) => (
         <span key={wi} className="inline-block whitespace-nowrap" aria-hidden="true">

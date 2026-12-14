@@ -3,7 +3,8 @@
 import { useState } from "react";
 import { useLocale } from "@/i18n/LocaleProvider";
 import { site } from "@/data/site";
-import { Button } from "@/components/ui/Button";
+import { MagneticButton } from "@/components/ui/MagneticButton";
+import { LetterTitle } from "@/components/ui/LetterTitle";
 
 // Fechamento: título grande, e-mail com botão de copiar, LinkedIn, GitHub e currículo.
 export function Contact() {
@@ -26,13 +27,11 @@ export function Contact() {
         <p className="mb-5 font-mono text-xs uppercase tracking-[0.18em] text-orange-text">
           <span className="text-muted">06 /</span> {t.contact.kicker}
         </p>
-        <h2 id="contato-title" className="font-display text-[clamp(3rem,10vw,8rem)] font-bold leading-[0.95] tracking-[-0.04em]">
-          {t.contact.title}
-        </h2>
+        <LetterTitle id="contato-title" text={t.contact.title} className="font-display text-[clamp(3rem,10vw,8rem)] font-bold leading-[0.95] tracking-[-0.04em]" />
         <p className="mx-auto mt-6 max-w-xl text-lg text-muted">{t.contact.text}</p>
 
         <div className="mt-10 flex flex-wrap justify-center gap-3">
-          <Button href={`mailto:${site.email}`}>{site.email}</Button>
+          <MagneticButton href={`mailto:${site.email}`}>{site.email}</MagneticButton>
           <button
             type="button"
             onClick={copy}
@@ -42,9 +41,9 @@ export function Contact() {
           </button>
         </div>
         <div className="mt-4 flex flex-wrap justify-center gap-2.5">
-          <Button href={site.linkedin} target="_blank" rel="noopener noreferrer" variant="ghost" size="sm">LinkedIn ↗</Button>
-          <Button href={site.github} target="_blank" rel="noopener noreferrer" variant="ghost" size="sm">GitHub ↗</Button>
-          <Button href={site.cv} download variant="ghost" size="sm">{t.contact.cv} ↓</Button>
+          <MagneticButton href={site.linkedin} target="_blank" rel="noopener noreferrer" variant="ghost" size="sm">LinkedIn ↗</MagneticButton>
+          <MagneticButton href={site.github} target="_blank" rel="noopener noreferrer" variant="ghost" size="sm">GitHub ↗</MagneticButton>
+          <MagneticButton href={site.cv} download variant="ghost" size="sm">{t.contact.cv} ↓</MagneticButton>
         </div>
         <p className="sr-only" aria-live="polite">{copied ? t.contact.copied : ""}</p>
       </div>

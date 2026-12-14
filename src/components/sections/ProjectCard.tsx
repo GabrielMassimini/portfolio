@@ -3,7 +3,7 @@
 import Image from "next/image";
 import type { Project } from "@/data/projects";
 import { useLocale } from "@/i18n/LocaleProvider";
-import { Button } from "@/components/ui/Button";
+import { MagneticButton } from "@/components/ui/MagneticButton";
 import { Chip } from "@/components/ui/Chip";
 
 // Card de um projeto: print, tipo, nome, resumo, destaques, tecnologias e links.
@@ -14,13 +14,13 @@ export function ProjectCard({ project, index, total }: { project: Project; index
 
   return (
     <article className="project-card flex h-full flex-col overflow-hidden rounded-3xl border border-line bg-surface lg:grid lg:grid-cols-[1.1fr_1fr]">
-      <div data-cursor={t.projects.open} className="relative aspect-[16/10] overflow-hidden border-b border-line bg-surface-2 lg:aspect-auto lg:border-b-0 lg:border-r">
+      <div data-cursor={t.projects.open} className="group/shot relative aspect-[16/10] overflow-hidden border-b border-line bg-surface-2 lg:aspect-auto lg:border-b-0 lg:border-r">
         <Image
           src={project.image.src}
           alt={p.imageAlt}
           fill
           sizes="(min-width: 1024px) 40vw, 100vw"
-          className="object-cover object-top"
+          className="object-cover object-top transition-transform duration-700 group-hover/shot:scale-105"
         />
       </div>
 
@@ -52,13 +52,13 @@ export function ProjectCard({ project, index, total }: { project: Project; index
 
         <div className="mt-auto flex flex-wrap gap-2.5">
           {project.links.demo && (
-            <Button href={project.links.demo} target="_blank" rel="noopener noreferrer" size="sm">
+            <MagneticButton href={project.links.demo} target="_blank" rel="noopener noreferrer" size="sm">
               {t.projects.demo} <span aria-hidden="true">↗</span>
-            </Button>
+            </MagneticButton>
           )}
-          <Button href={project.links.code} target="_blank" rel="noopener noreferrer" variant="ghost" size="sm">
+          <MagneticButton href={project.links.code} target="_blank" rel="noopener noreferrer" variant="ghost" size="sm">
             {t.projects.code} <span aria-hidden="true">↗</span>
-          </Button>
+          </MagneticButton>
         </div>
       </div>
     </article>

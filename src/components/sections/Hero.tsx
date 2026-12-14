@@ -2,7 +2,7 @@
 
 import { useLocale } from "@/i18n/LocaleProvider";
 import { site } from "@/data/site";
-import { Button } from "@/components/ui/Button";
+import { MagneticButton } from "@/components/ui/MagneticButton";
 import { RevealText } from "@/components/ui/RevealText";
 import { HeroVisual } from "@/components/hero/HeroVisual";
 
@@ -32,11 +32,11 @@ export function Hero() {
           <p className="mt-5 max-w-xl text-lg leading-relaxed text-muted">{t.hero.pitch}</p>
 
           <div className="mt-9 flex flex-wrap gap-3">
-            <Button href="#projetos">{t.hero.ctaProjects}</Button>
-            <Button href={site.cv} variant="ghost" download>
+            <MagneticButton href="#projetos">{t.hero.ctaProjects}</MagneticButton>
+            <MagneticButton href={site.cv} variant="ghost" download>
               {t.hero.ctaCv}
               <span aria-hidden="true">↓</span>
-            </Button>
+            </MagneticButton>
           </div>
         </div>
 
