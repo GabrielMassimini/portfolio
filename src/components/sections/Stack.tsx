@@ -1,13 +1,10 @@
-"use client";
-
-import { useLocale } from "@/i18n/LocaleProvider";
+import type { Dictionary } from "@/i18n/pt";
 import { Section } from "@/components/ui/Section";
 import { Chip } from "@/components/ui/Chip";
 import { TiltCard } from "@/components/ui/TiltCard";
 
 // Ferramentas agrupadas por área.
-export function Stack() {
-  const { t } = useLocale();
+export function Stack({ t }: { t: Dictionary }) {
   return (
     <Section id="stack" index="05" kicker={t.stack.kicker} title={t.stack.title}>
       <ul className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">

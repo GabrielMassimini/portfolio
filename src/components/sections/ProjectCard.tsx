@@ -1,20 +1,23 @@
-"use client";
-
 import Image from "next/image";
 import type { Project } from "@/data/projects";
-import { useLocale } from "@/i18n/LocaleProvider";
+import type { Dictionary } from "@/i18n/pt";
+import type { Locale } from "@/i18n/LocaleProvider";
 import { MagneticButton } from "@/components/ui/MagneticButton";
 import { Chip } from "@/components/ui/Chip";
 
 // Card de um projeto: print, tipo, nome, resumo, destaques, tecnologias e links.
-export function ProjectCard({ project, index, total }: { project: Project; index: number; total: number }) {
-  const { locale, t } = useLocale();
+type Props = { project: Project; index: number; total: number; t: Dictionary; locale: Locale };
+
+export function ProjectCard({ project, index, total, t, locale }: Props) {
   const p = project.text[locale];
   const num = (n: number) => String(n).padStart(2, "0");
 
   return (
     <article className="project-card flex h-full flex-col overflow-hidden rounded-3xl border border-line bg-surface lg:grid lg:grid-cols-[1.1fr_1fr]">
-      <div data-cursor={t.projects.open} className="group/shot relative aspect-[16/10] overflow-hidden border-b border-line bg-surface-2 lg:aspect-auto lg:border-b-0 lg:border-r">
+      <div
+        data-cursor={t.projects.open}
+        className="group/shot relative aspect-[16/10] overflow-hidden border-b border-line bg-surface-2 lg:aspect-auto lg:border-b-0 lg:border-r"
+      >
         <Image
           src={project.image.src}
           alt={p.imageAlt}

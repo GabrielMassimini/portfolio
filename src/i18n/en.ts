@@ -4,6 +4,9 @@ import type { Dictionary } from "./pt";
 export const en: Dictionary = {
   meta: {
     title: "Gabriel Massimini · Technology | Applied AI, Automation and Development",
+    description:
+      "Gabriel Massimini's portfolio: applied AI, automation and development, built on 3 years of communications for tech clients like Intel and Grupo OLX.",
+    ogAlt: "Gabriel Massimini: 3D avatar and the portfolio title",
   },
   a11y: {
     skip: "Skip to content",
@@ -73,11 +76,37 @@ export const en: Dictionary = {
     title: "Where I deliver results today.",
     studying: "studying",
     items: [
-      { id: "ai", title: "Applied AI", text: "Prompt engineering, LLM APIs, agents and prompt and model evaluation.", tags: ["Prompts", "LLMs", "Agents", "Evaluation"] },
-      { id: "auto", title: "Automation", text: "Workflows that collect, process and deliver information on their own, with logs and alerts.", tags: ["n8n", "APIs", "Telegram", "Google Sheets"] },
-      { id: "dev", title: "Development", text: "Web apps and APIs, from the front end to the database.", tags: ["React", "TypeScript", "Java", "Python"] },
-      { id: "comms", title: "Communication", text: "The bridge between tech and business: explaining, persuading and aligning people.", tags: ["Press", "Spokespeople", "Clarity"] },
-      { id: "sec", title: "Cybersecurity", text: "Networking, Linux and web vulnerabilities (OWASP Top 10), through Alura courses and the DIO + Santander bootcamp.", tags: ["Networking", "Linux", "OWASP"], studying: true },
+      {
+        id: "ai",
+        title: "Applied AI",
+        text: "Prompt engineering, LLM APIs, agents and prompt and model evaluation.",
+        tags: ["Prompts", "LLMs", "Agents", "Evaluation"],
+      },
+      {
+        id: "auto",
+        title: "Automation",
+        text: "Workflows that collect, process and deliver information on their own, with logs and alerts.",
+        tags: ["n8n", "APIs", "Telegram", "Google Sheets"],
+      },
+      {
+        id: "dev",
+        title: "Development",
+        text: "Web apps and APIs, from the front end to the database.",
+        tags: ["React", "TypeScript", "Java", "Python"],
+      },
+      {
+        id: "comms",
+        title: "Communication",
+        text: "The bridge between tech and business: explaining, persuading and aligning people.",
+        tags: ["Press", "Spokespeople", "Clarity"],
+      },
+      {
+        id: "sec",
+        title: "Cybersecurity",
+        text: "Networking, Linux and web vulnerabilities (OWASP Top 10), through Alura courses and the DIO + Santander bootcamp.",
+        tags: ["Networking", "Linux", "OWASP"],
+        studying: true,
+      },
     ],
   },
   projects: {
@@ -94,10 +123,30 @@ export const en: Dictionary = {
     title: "How I got here.",
     items: [
       { when: "2023", org: "Canal K – Mídia do Brasil", role: "Communications Intern", text: "Sports content, scripts and social media." },
-      { when: "2024 – 2025", org: "Mention", role: "PR Intern and Junior Press Officer", text: "Around 35 clients at once, many in technology, innovation and gaming." },
-      { when: "2025 – 2026", org: "Burson", role: "Executive PR Assistant · Intel LatAm account", text: "AI, machine learning, cybersecurity, cloud and edge computing; spokespeople and tech events." },
-      { when: "2026 – present", org: "Weber Shandwick", role: "Public Relations Consultant · Grupo OLX account", text: "Positioning, press, influencers and crisis management, with AI in the team's daily work." },
-      { when: "2026 – 2027", org: "FIAP + AI projects", role: "Systems Analysis and Development", text: "Technical education moving alongside the AI and automation projects published on GitHub." },
+      {
+        when: "2024 – 2025",
+        org: "Mention",
+        role: "PR Intern and Junior Press Officer",
+        text: "Around 35 clients at once, many in technology, innovation and gaming.",
+      },
+      {
+        when: "2025 – 2026",
+        org: "Burson",
+        role: "Executive PR Assistant · Intel LatAm account",
+        text: "AI, machine learning, cybersecurity, cloud and edge computing; spokespeople and tech events.",
+      },
+      {
+        when: "2026 – present",
+        org: "Weber Shandwick",
+        role: "Public Relations Consultant · Grupo OLX account",
+        text: "Positioning, press, influencers and crisis management, with AI in the team's daily work.",
+      },
+      {
+        when: "2026 – 2027",
+        org: "FIAP + AI projects",
+        role: "Systems Analysis and Development",
+        text: "Technical education moving alongside the AI and automation projects published on GitHub.",
+      },
     ],
   },
   stack: {

@@ -22,4 +22,5 @@ export const mono = localFont({
   variable: "--font-mono",
   weight: "100 800",
   display: "swap",
+  preload: false, // usada só em detalhes pequenos: não precisa disputar o carregamento inicial
 });

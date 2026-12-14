@@ -1,10 +1,7 @@
-"use client";
-
-import { useLocale } from "@/i18n/LocaleProvider";
+import type { Dictionary } from "@/i18n/pt";
 
 // Rodapé com créditos (inclusive do modelo 3D, exigido pela licença CC BY).
-export function Footer() {
-  const { t } = useLocale();
+export function Footer({ t }: { t: Dictionary }) {
   return (
     <footer className="border-t border-line">
       <div className="mx-auto flex max-w-6xl flex-col gap-2 px-5 py-10 text-sm text-muted sm:px-8 md:flex-row md:justify-between">

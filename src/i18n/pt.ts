@@ -2,6 +2,9 @@
 export const pt = {
   meta: {
     title: "Gabriel Massimini · Tecnologia | IA Aplicada, Automação e Desenvolvimento",
+    description:
+      "Portfólio de Gabriel Massimini: IA aplicada, automação e desenvolvimento, com base em 3 anos de comunicação para clientes de tecnologia como Intel e Grupo OLX.",
+    ogAlt: "Gabriel Massimini: avatar 3D e o título do portfólio",
   },
   a11y: {
     skip: "Pular para o conteúdo",
@@ -71,11 +74,37 @@ export const pt = {
     title: "Onde eu gero resultado hoje.",
     studying: "em estudo",
     items: [
-      { id: "ai", title: "IA aplicada", text: "Engenharia de prompt, APIs de LLM, agentes e avaliação de prompts e modelos.", tags: ["Prompts", "LLMs", "Agentes", "Avaliação"] },
-      { id: "auto", title: "Automação", text: "Fluxos que coletam, tratam e entregam informação sozinhos, com log e alertas.", tags: ["n8n", "APIs", "Telegram", "Google Sheets"] },
-      { id: "dev", title: "Desenvolvimento", text: "Aplicações web e APIs, do front-end ao banco de dados.", tags: ["React", "TypeScript", "Java", "Python"] },
-      { id: "comms", title: "Comunicação", text: "A ponte entre o técnico e o negócio: explicar, convencer e alinhar pessoas.", tags: ["Imprensa", "Porta-vozes", "Clareza"] },
-      { id: "sec", title: "Cibersegurança", text: "Redes, Linux e vulnerabilidades web (OWASP Top 10), em cursos da Alura e do bootcamp DIO + Santander.", tags: ["Redes", "Linux", "OWASP"], studying: true },
+      {
+        id: "ai",
+        title: "IA aplicada",
+        text: "Engenharia de prompt, APIs de LLM, agentes e avaliação de prompts e modelos.",
+        tags: ["Prompts", "LLMs", "Agentes", "Avaliação"],
+      },
+      {
+        id: "auto",
+        title: "Automação",
+        text: "Fluxos que coletam, tratam e entregam informação sozinhos, com log e alertas.",
+        tags: ["n8n", "APIs", "Telegram", "Google Sheets"],
+      },
+      {
+        id: "dev",
+        title: "Desenvolvimento",
+        text: "Aplicações web e APIs, do front-end ao banco de dados.",
+        tags: ["React", "TypeScript", "Java", "Python"],
+      },
+      {
+        id: "comms",
+        title: "Comunicação",
+        text: "A ponte entre o técnico e o negócio: explicar, convencer e alinhar pessoas.",
+        tags: ["Imprensa", "Porta-vozes", "Clareza"],
+      },
+      {
+        id: "sec",
+        title: "Cibersegurança",
+        text: "Redes, Linux e vulnerabilidades web (OWASP Top 10), em cursos da Alura e do bootcamp DIO + Santander.",
+        tags: ["Redes", "Linux", "OWASP"],
+        studying: true,
+      },
     ],
   },
   projects: {
@@ -91,11 +120,36 @@ export const pt = {
     kicker: "Trajetória",
     title: "O caminho até aqui.",
     items: [
-      { when: "2023", org: "Canal K – Mídia do Brasil", role: "Estagiário de Comunicação", text: "Conteúdo esportivo, roteiros e redes sociais." },
-      { when: "2024 – 2025", org: "Mention", role: "Estagiário de PR e Assessor de Imprensa Júnior", text: "Cerca de 35 clientes ao mesmo tempo, muitos de tecnologia, inovação e games." },
-      { when: "2025 – 2026", org: "Burson", role: "Assistente Executivo de PR · conta da Intel LatAm", text: "IA, machine learning, cibersegurança, cloud e edge computing; porta-vozes e eventos de tecnologia." },
-      { when: "2026 – atual", org: "Weber Shandwick", role: "Consultor de Relações Públicas · conta do Grupo OLX", text: "Posicionamento, imprensa, influenciadores e gestão de crise, com IA no dia a dia da equipe." },
-      { when: "2026 – 2027", org: "FIAP + projetos de IA", role: "Análise e Desenvolvimento de Sistemas", text: "A formação técnica caminhando junto com os projetos de IA e automação publicados no GitHub." },
+      {
+        when: "2023",
+        org: "Canal K – Mídia do Brasil",
+        role: "Estagiário de Comunicação",
+        text: "Conteúdo esportivo, roteiros e redes sociais.",
+      },
+      {
+        when: "2024 – 2025",
+        org: "Mention",
+        role: "Estagiário de PR e Assessor de Imprensa Júnior",
+        text: "Cerca de 35 clientes ao mesmo tempo, muitos de tecnologia, inovação e games.",
+      },
+      {
+        when: "2025 – 2026",
+        org: "Burson",
+        role: "Assistente Executivo de PR · conta da Intel LatAm",
+        text: "IA, machine learning, cibersegurança, cloud e edge computing; porta-vozes e eventos de tecnologia.",
+      },
+      {
+        when: "2026 – atual",
+        org: "Weber Shandwick",
+        role: "Consultor de Relações Públicas · conta do Grupo OLX",
+        text: "Posicionamento, imprensa, influenciadores e gestão de crise, com IA no dia a dia da equipe.",
+      },
+      {
+        when: "2026 – 2027",
+        org: "FIAP + projetos de IA",
+        role: "Análise e Desenvolvimento de Sistemas",
+        text: "A formação técnica caminhando junto com os projetos de IA e automação publicados no GitHub.",
+      },
     ],
   },
   stack: {

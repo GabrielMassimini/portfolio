@@ -1,10 +1,7 @@
-"use client";
-
-import { useLocale } from "@/i18n/LocaleProvider";
+import type { Dictionary } from "@/i18n/pt";
 
 // Faixa curta e leve de curiosidade, sem título grande.
-export function OffCode() {
-  const { t } = useLocale();
+export function OffCode({ t }: { t: Dictionary }) {
   return (
     <section id="fora-do-codigo" aria-labelledby="fora-do-codigo-title" className="border-t border-line">
       <div className="mx-auto flex max-w-6xl flex-col gap-6 px-5 py-14 sm:px-8 md:flex-row md:items-center md:justify-between">

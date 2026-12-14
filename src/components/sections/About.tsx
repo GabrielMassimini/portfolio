@@ -1,11 +1,8 @@
-"use client";
-
-import { useLocale } from "@/i18n/LocaleProvider";
+import type { Dictionary } from "@/i18n/pt";
 import { Section } from "@/components/ui/Section";
 
 // Quem eu sou: texto à esquerda e uma ficha rápida à direita.
-export function About() {
-  const { t } = useLocale();
+export function About({ t }: { t: Dictionary }) {
   return (
     <Section id="sobre" index="01" kicker={t.about.kicker} title={t.about.title}>
       <div className="grid gap-12 lg:grid-cols-[1.5fr_1fr]">

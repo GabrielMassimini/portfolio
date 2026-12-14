@@ -1,11 +1,8 @@
-"use client";
-
-import { useLocale } from "@/i18n/LocaleProvider";
+import type { Dictionary } from "@/i18n/pt";
 import { CountUp } from "@/components/ui/CountUp";
 
 // Faixa de números logo abaixo do hero. Cada número conta do zero quando entra na tela.
-export function Stats() {
-  const { t } = useLocale();
+export function Stats({ t }: { t: Dictionary }) {
   return (
     <section id="numeros" aria-label={t.stats.label} className="relative border-t border-line">
       <ul className="mx-auto grid max-w-6xl sm:grid-cols-3">

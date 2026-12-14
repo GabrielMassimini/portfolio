@@ -1,10 +1,7 @@
-"use client";
-
-import { useLocale } from "@/i18n/LocaleProvider";
+import type { Dictionary } from "@/i18n/pt";
 
 // Link invisível que aparece ao apertar Tab: leva direto ao conteúdo (acessibilidade por teclado).
-export function SkipLink() {
-  const { t } = useLocale();
+export function SkipLink({ t }: { t: Dictionary }) {
   return (
     <a
       href="#conteudo"
