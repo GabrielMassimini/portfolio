@@ -154,10 +154,11 @@ export const pt = {
   },
   stack: {
     kicker: "Stack",
-    title: "Ferramentas do dia a dia.",
+    title: "Em estudo, todo dia.",
+    note: 'Tudo o que está aqui eu uso nos meus projetos e sigo estudando. Nenhuma ferramenta está "pronta": a ideia é aperfeiçoar um pouco a cada dia.',
     groups: [
       { title: "IA", items: ["Claude", "OpenAI", "Gemini", "Claude Code", "Engenharia de prompt"] },
-      { title: "Segurança (em estudo)", items: ["Redes", "Linux", "OWASP Top 10"] },
+      { title: "Segurança", items: ["Redes", "Linux", "OWASP Top 10"] },
       { title: "Automação", items: ["n8n", "Make", "Zapier", "Telegram", "Google Sheets"] },
       { title: "Front-end", items: ["HTML", "CSS", "Tailwind CSS", "JavaScript", "TypeScript", "React", "Next.js", "Vue"] },
       { title: "Back-end e banco", items: ["Java", "Spring Boot", "Python", "FastAPI", "Node.js", "SQL", "Oracle"] },
@@ -166,13 +167,13 @@ export const pt = {
   },
   offcode: {
     kicker: "Fora do código",
-    text: "Games desde pequeno, sempre perto dos esportes e, longe das telas, tênis.",
-    chips: ["Games", "Esportes", "Tênis"],
+    text: "Gamer desde criança, apaixonado por tecnologia e movido a esporte, principalmente tênis e futebol. No fim de semana, troco a balada por família e amigos reunidos: conversa boa, muita risada e, claro, uma partida de alguma coisa.",
+    chips: ["Games", "Tecnologia", "Tênis", "Futebol", "Família e amigos"],
   },
   contact: {
     kicker: "Contato",
     title: "Bora conversar?",
-    text: "Estou aberto a estágio, trainee e vagas júnior em IA aplicada e cibersegurança.",
+    text: "Estou aberto a estágio, trainee e vagas júnior em tecnologia: de IA aplicada e cibersegurança a desenvolvimento e áreas afins.",
     copy: "Copiar e-mail",
     copied: "E-mail copiado!",
     cv: "Baixar currículo",

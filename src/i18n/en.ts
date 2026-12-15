@@ -151,10 +151,11 @@ export const en: Dictionary = {
   },
   stack: {
     kicker: "Stack",
-    title: "Everyday tools.",
+    title: "Studying, every day.",
+    note: 'I use everything here in my projects and I\'m still studying all of it. No tool is ever "done": the idea is to get a little better every day.',
     groups: [
       { title: "AI", items: ["Claude", "OpenAI", "Gemini", "Claude Code", "Prompt engineering"] },
-      { title: "Security (studying)", items: ["Networking", "Linux", "OWASP Top 10"] },
+      { title: "Security", items: ["Networking", "Linux", "OWASP Top 10"] },
       { title: "Automation", items: ["n8n", "Make", "Zapier", "Telegram", "Google Sheets"] },
       { title: "Front end", items: ["HTML", "CSS", "Tailwind CSS", "JavaScript", "TypeScript", "React", "Next.js", "Vue"] },
       { title: "Back end and database", items: ["Java", "Spring Boot", "Python", "FastAPI", "Node.js", "SQL", "Oracle"] },
@@ -163,13 +164,13 @@ export const en: Dictionary = {
   },
   offcode: {
     kicker: "Off the code",
-    text: "Gaming since I was a kid, always close to sports and, away from screens, tennis.",
-    chips: ["Games", "Sports", "Tennis"],
+    text: "A gamer since I was a kid, passionate about tech and fueled by sports, especially tennis and soccer. On weekends I'd rather skip the club for family and friends: good conversation, lots of laughs and, of course, a match of something.",
+    chips: ["Games", "Tech", "Tennis", "Soccer", "Family & friends"],
   },
   contact: {
     kicker: "Contact",
     title: "Let's talk?",
-    text: "I'm open to internships, trainee programs and junior roles in applied AI and cybersecurity.",
+    text: "I'm open to internships, trainee programs and junior roles in tech: from applied AI and cybersecurity to development and related fields.",
     copy: "Copy email",
     copied: "Email copied!",
     cv: "Download résumé",
