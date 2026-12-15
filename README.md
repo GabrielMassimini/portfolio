@@ -90,4 +90,3 @@ O código foi revisado, testado e publicado por mim.
 ## Créditos
 
 - Avatar 3D personalizado a partir do modelo ["BONECO"](https://sketchfab.com/3d-models/boneco-2dd8e66fe41f4a5090a35cdb320b89bf), de [DAPENHA](https://sketchfab.com/dapenha), sob licença [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
-- Ideia de portfólio com avatar inspirada no portfólio de [João Mesquita](https://github.com/JhotaDev/portfolio).
