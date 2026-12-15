@@ -22,7 +22,12 @@ export function ProjectsScene({ hint, children }: { hint: string; children: Reac
         const mm = gsap.matchMedia();
         revert = () => mm.revert();
         mm.add("(min-width: 1024px) and (prefers-reduced-motion: no-preference)", () => {
-          const distance = () => el.scrollWidth - window.innerWidth + 64;
+          // Quanto a trilha precisa andar para o último card terminar alinhado à margem direita do conteúdo
+          // (a mesma distância que a trilha começa da esquerda). Vale para qualquer largura de tela.
+          const distance = () => {
+            const left = pin.current?.getBoundingClientRect().left ?? 0;
+            return Math.max(0, el.scrollWidth - (window.innerWidth - 2 * left));
+          };
           const tween = gsap.to(el, {
             x: () => -distance(),
             ease: "none",
