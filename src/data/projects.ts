@@ -20,7 +20,7 @@ export type Project = {
 export const projects: Project[] = [
   {
     id: "radar-golpes",
-    image: { src: "/projects/golpes-demo.jpg", width: 760, height: 653 },
+    image: { src: "/projects/golpes-demo.jpg", width: 1600, height: 1000 },
     stack: ["Python", "FastAPI", "Pydantic", "Gemini", "n8n", "Vercel"],
     links: {
       demo: "https://radar-golpes-ia.vercel.app",
@@ -36,7 +36,7 @@ export const projects: Project[] = [
           "Prompts versionados e avaliação de prompts e modelos",
           "API em FastAPI na Vercel e bot no Telegram via n8n",
         ],
-        imageAlt: "Tela do Radar de Golpes IA analisando uma mensagem suspeita",
+        imageAlt: "Radar de Golpes IA marcando uma mensagem como risco alto e destacando os trechos suspeitos",
       },
       en: {
         type: "Applied AI · Security",
@@ -47,13 +47,13 @@ export const projects: Project[] = [
           "Versioned prompts and prompt and model evaluation",
           "FastAPI on Vercel and a Telegram bot through n8n",
         ],
-        imageAlt: "Scam Radar AI screen analyzing a suspicious message",
+        imageAlt: "Scam Radar AI flagging a message as high risk and highlighting the suspicious parts",
       },
     },
   },
   {
     id: "radar-clipping",
-    image: { src: "/projects/clipping.jpg", width: 696, height: 399 },
+    image: { src: "/projects/clipping.jpg", width: 1600, height: 1000 },
     stack: ["n8n", "Gemini", "Telegram", "Gmail", "Google Sheets"],
     links: { code: "https://github.com/GabrielMassimini/radar-clipping-ia" },
     text: {
@@ -85,7 +85,7 @@ export const projects: Project[] = [
   },
   {
     id: "apuracao-aberta",
-    image: { src: "/projects/eleicoes.jpg", width: 800, height: 506 },
+    image: { src: "/projects/eleicoes.jpg", width: 1600, height: 1000 },
     stack: ["Next.js", "React", "TypeScript", "Tailwind", "MapLibre GL", "Zod", "Vitest"],
     // sem demo por enquanto: o painel ainda não foi publicado (o README do projeto diz "preencher após o deploy")
     links: { code: "https://github.com/GabrielMassimini/eleicoes-2026" },
@@ -116,7 +116,7 @@ export const projects: Project[] = [
   },
   {
     id: "masspay",
-    image: { src: "/projects/masspay.jpg", width: 800, height: 500 },
+    image: { src: "/projects/masspay.jpg", width: 1600, height: 1000 },
     stack: ["Java", "Spring Boot", "Oracle", "React", "TypeScript"],
     links: { demo: "https://gabrielmassimini.github.io/masspay/", code: "https://github.com/GabrielMassimini/masspay" },
     text: {
@@ -129,7 +129,7 @@ export const projects: Project[] = [
           "Dashboard de conta, fluxo de caixa, gastos, transações e limites",
           "Front-end em React e TypeScript",
         ],
-        imageAlt: "Tela inicial do MassPay",
+        imageAlt: "Painel do MassPay com saldo, fluxo de caixa e distribuição de gastos",
       },
       en: {
         type: "Fintech · FIAP",
@@ -141,13 +141,13 @@ export const projects: Project[] = [
           "Account dashboard, cash flow, expenses, transactions and limits",
           "React and TypeScript front end",
         ],
-        imageAlt: "MassPay home screen",
+        imageAlt: "MassPay dashboard with balance, cash flow and spending breakdown",
       },
     },
   },
   {
     id: "estante-games",
-    image: { src: "/projects/estante.jpg", width: 1280, height: 900 },
+    image: { src: "/projects/estante.jpg", width: 1600, height: 1000 },
     stack: ["React", "TypeScript", "Tailwind", "Vite"],
     links: { demo: "https://gabrielmassimini.github.io/estante-de-games/", code: "https://github.com/GabrielMassimini/estante-de-games" },
     text: {
@@ -169,7 +169,7 @@ export const projects: Project[] = [
   },
   {
     id: "sorteador",
-    image: { src: "/projects/sorteador.jpg", width: 800, height: 455 },
+    image: { src: "/projects/sorteador.jpg", width: 1600, height: 1000 },
     stack: ["JavaScript", "HTML", "CSS"],
     links: { demo: "https://gabrielmassimini.github.io/sorteador-de-times/", code: "https://github.com/GabrielMassimini/sorteador-de-times" },
     text: {
@@ -178,14 +178,14 @@ export const projects: Project[] = [
         name: "Sorteador de Times",
         summary: "Monta times equilibrados por nível de habilidade.",
         highlights: ["O algoritmo guloso achou a divisão ideal em 373 de 400 cenários testados"],
-        imageAlt: "Tela inicial do Sorteador de Times",
+        imageAlt: "Sorteador de Times mostrando dois times equilibrados após o sorteio",
       },
       en: {
         type: "Algorithms · JavaScript",
         name: "Team Picker",
         summary: "Builds balanced teams by skill level.",
         highlights: ["The greedy algorithm found the ideal split in 373 of 400 tested scenarios"],
-        imageAlt: "Team Picker home screen",
+        imageAlt: "Team Picker showing two balanced teams after a draw",
       },
     },
   },

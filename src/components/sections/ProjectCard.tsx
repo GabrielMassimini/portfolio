@@ -23,7 +23,7 @@ export function ProjectCard({ project, index, total, t, locale }: Props) {
           alt={p.imageAlt}
           fill
           sizes="(min-width: 1024px) 40vw, 100vw"
-          className="object-cover object-top transition-transform duration-700 group-hover/shot:scale-105"
+          className="object-cover object-center transition-transform duration-700 group-hover/shot:scale-105"
         />
       </div>
 
