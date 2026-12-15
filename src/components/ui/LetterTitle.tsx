@@ -45,19 +45,37 @@ export function LetterTitle({ text, id, className = "" }: { text: string; id: st
     <h2 ref={box} id={id} className={`reveal-on-view ${className}`} onPointerMove={onMove} onPointerLeave={onLeave}>
       <span className="sr-only">{text}</span>
       <span aria-hidden="true" key={text}>
-        {[...text].map((ch, i) =>
-          ch === " " ? (
-            <span key={i}> </span>
-          ) : (
-            <span key={i} className="ch" style={{ "--i": i } as CSSProperties}>
-              {/* a letra fica num span interno para o efeito do mouse não brigar com a entrada */}
-              <span data-ch className="inline-block transition-[transform,color] duration-200 ease-out">
-                {ch}
-              </span>
+        {/* cada palavra fica inteira na mesma linha, para a pontuação nunca cair sozinha */}
+        {words(text).map((w, wi) => (
+          <span key={wi}>
+            {wi > 0 && " "}
+            <span className="whitespace-nowrap">
+              {w.chars.map(({ ch, i }) => (
+                <span key={i} className="ch" style={{ "--i": i } as CSSProperties}>
+                  {/* a letra fica num span interno para o efeito do mouse não brigar com a entrada */}
+                  <span data-ch className="inline-block transition-[transform,color] duration-200 ease-out">
+                    {ch}
+                  </span>
+                </span>
+              ))}
             </span>
-          ),
-        )}
+          </span>
+        ))}
       </span>
     </h2>
   );
+}
+
+// Separa o texto em palavras, guardando a posição de cada letra no texto todo (usada no atraso da entrada).
+function words(text: string) {
+  const out: { chars: { ch: string; i: number }[] }[] = [];
+  let cur: { ch: string; i: number }[] = [];
+  [...text].forEach((ch, i) => {
+    if (ch === " ") {
+      if (cur.length) out.push({ chars: cur });
+      cur = [];
+    } else cur.push({ ch, i });
+  });
+  if (cur.length) out.push({ chars: cur });
+  return out;
 }
