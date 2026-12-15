@@ -85,10 +85,9 @@ export const projects: Project[] = [
   },
   {
     id: "apuracao-aberta",
-    image: { src: "/projects/eleicoes-mockup.jpg", width: 1600, height: 1000 },
+    image: { src: "/projects/eleicoes-demo-mockup.jpg", width: 1600, height: 1000 },
     stack: ["Next.js", "React", "TypeScript", "Tailwind", "MapLibre GL", "Zod", "Vitest"],
-    // sem demo por enquanto: o painel ainda não foi publicado (o README do projeto diz "preencher após o deploy")
-    links: { code: "https://github.com/GabrielMassimini/eleicoes-2026" },
+    links: { demo: "https://apuracao-aberta.vercel.app", code: "https://github.com/GabrielMassimini/eleicoes-2026" },
     text: {
       pt: {
         type: "Dados · Full stack",
@@ -171,7 +170,10 @@ export const projects: Project[] = [
     id: "sorteador",
     image: { src: "/projects/sorteador-mockup.jpg", width: 1600, height: 1000 },
     stack: ["JavaScript", "HTML", "CSS"],
-    links: { demo: "https://gabrielmassimini.github.io/sorteador-de-times/", code: "https://github.com/GabrielMassimini/sorteador-de-times" },
+    links: {
+      demo: "https://gabrielmassimini.github.io/sorteador-de-times/",
+      code: "https://github.com/GabrielMassimini/sorteador-de-times",
+    },
     text: {
       pt: {
         type: "Algoritmos · JavaScript",
