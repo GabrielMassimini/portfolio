@@ -13,18 +13,21 @@ export function ProjectCard({ project, index, total, t, locale }: Props) {
   const num = (n: number) => String(n).padStart(2, "0");
 
   return (
-    <article className="project-card flex h-full flex-col overflow-hidden rounded-3xl border border-line bg-surface lg:grid lg:grid-cols-[1.1fr_1fr]">
+    <article className="project-card flex h-full flex-col overflow-hidden rounded-3xl border border-line bg-surface lg:grid lg:grid-cols-[1.3fr_1fr]">
+      {/* No computador a coluna é mais alta que a imagem: o mockup fica inteiro, centralizado como um quadro. */}
       <div
         data-cursor={t.projects.open}
-        className="group/shot relative aspect-[16/10] overflow-hidden border-b border-line bg-surface-2 lg:aspect-auto lg:border-b-0 lg:border-r"
+        className="group/shot border-b border-line bg-surface-2 lg:flex lg:items-center lg:border-b-0 lg:border-r lg:p-5"
       >
-        <Image
-          src={project.image.src}
-          alt={p.imageAlt}
-          fill
-          sizes="(min-width: 1024px) 40vw, 100vw"
-          className="object-cover object-center transition-transform duration-700 group-hover/shot:scale-105"
-        />
+        <div className="relative aspect-[16/10] w-full overflow-hidden lg:rounded-2xl lg:shadow-[0_20px_50px_-20px_rgba(0,0,0,0.6)] lg:ring-1 lg:ring-white/10">
+          <Image
+            src={project.image.src}
+            alt={p.imageAlt}
+            fill
+            sizes="(min-width: 1024px) 40vw, 100vw"
+            className="object-cover transition-transform duration-700 group-hover/shot:scale-105"
+          />
+        </div>
       </div>
 
       <div className="flex flex-1 flex-col p-6 sm:p-8">
