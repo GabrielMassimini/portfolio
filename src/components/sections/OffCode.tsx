@@ -9,9 +9,9 @@ export function OffCode({ t }: { t: Dictionary }) {
           <h2 id="fora-do-codigo-title" className="mb-2 font-mono text-xs uppercase tracking-[0.18em] text-orange-text">
             {t.offcode.kicker}
           </h2>
-          <p className="max-w-xl font-display text-2xl font-medium leading-snug tracking-tight">{t.offcode.text}</p>
+          <p className="max-w-2xl text-pretty font-display text-xl font-medium leading-snug tracking-tight sm:text-2xl">{t.offcode.text}</p>
         </div>
-        <ul className="flex gap-2">
+        <ul className="flex flex-wrap gap-2 md:max-w-xs md:justify-end">
           {t.offcode.chips.map((c) => (
             <li key={c} className="rounded-full border border-line-strong px-4 py-2 font-mono text-sm text-muted">
               {c}
