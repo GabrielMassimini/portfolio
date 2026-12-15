@@ -3,7 +3,7 @@ export const pt = {
   meta: {
     title: "Gabriel Massimini · Tecnologia | IA Aplicada e Cibersegurança",
     description:
-      "Portfólio de Gabriel Massimini: IA aplicada e cibersegurança, com base em 3 anos de comunicação para clientes de tecnologia como Intel e Grupo OLX.",
+      "Portfólio de Gabriel Massimini: IA aplicada e cibersegurança, com base em três anos de comunicação para clientes de tecnologia como Intel e Grupo OLX.",
     ogAlt: "Gabriel Massimini: avatar 3D e o título do portfólio",
   },
   a11y: {
@@ -31,7 +31,7 @@ export const pt = {
     name: "Gabriel Massimini",
     title: "Tecnologia | IA Aplicada e Cibersegurança",
     pitch:
-      "Uso IA para automatizar processos e identificar golpes digitais, e estudo cibersegurança para construir sistemas mais seguros, com a clareza de quem passou 3 anos traduzindo tecnologia para pessoas.",
+      "Uso IA para automatizar processos e identificar golpes digitais, e estudo cibersegurança para construir sistemas mais seguros, com a clareza de quem passou três anos traduzindo tecnologia para pessoas.",
     ctaProjects: "Ver projetos",
     ctaCv: "Baixar currículo",
     scroll: "Role para explorar",
@@ -42,7 +42,7 @@ export const pt = {
       sobre: "Da comunicação para o código!",
       "o-que-eu-faco": "IA e segurança 🔐",
       projetos: "Testa o Radar de Golpes!",
-      trajetoria: "3 anos de comunicação em tech",
+      trajetoria: "Três anos de comunicação em tech",
       stack: "Minhas ferramentas 🛠️",
       contato: "Bora conversar? 📬",
     } as Record<string, string>,
@@ -60,7 +60,7 @@ export const pt = {
     title: "Da comunicação para a tecnologia, sem largar o que me diferencia.",
     paragraphs: [
       "Sou formado em Comunicação (Jornalismo) pelo Mackenzie e estudo Análise e Desenvolvimento de Sistemas na FIAP, com previsão de conclusão em dezembro de 2027. Estou em transição para Tecnologia, com foco em IA aplicada e cibersegurança.",
-      "Na comunicação, atendo há 3 anos clientes de tecnologia e inovação, como Intel e Grupo OLX, traduzindo temas técnicos para diferentes públicos. É essa ponte entre o técnico e as pessoas que eu levo para cada projeto que construo.",
+      "Na comunicação, atendo há três anos clientes de tecnologia e inovação, como Intel e Grupo OLX, traduzindo temas técnicos para diferentes públicos. É essa ponte entre o técnico e as pessoas que eu levo para cada projeto que construo.",
     ],
     facts: [
       { k: "Formação", v: "Jornalismo · Mackenzie" },

@@ -5,7 +5,7 @@ export const en: Dictionary = {
   meta: {
     title: "Gabriel Massimini · Technology | Applied AI and Cybersecurity",
     description:
-      "Gabriel Massimini's portfolio: applied AI and cybersecurity, built on 3 years of communications for tech clients like Intel and Grupo OLX.",
+      "Gabriel Massimini's portfolio: applied AI and cybersecurity, built on three years of communications for tech clients like Intel and Grupo OLX.",
     ogAlt: "Gabriel Massimini: 3D avatar and the portfolio title",
   },
   a11y: {
@@ -33,7 +33,7 @@ export const en: Dictionary = {
     name: "Gabriel Massimini",
     title: "Technology | Applied AI and Cybersecurity",
     pitch:
-      "I use AI to automate processes and spot online scams, and I study cybersecurity to build safer systems, with the clarity of someone who spent 3 years translating technology for people.",
+      "I use AI to automate processes and spot online scams, and I study cybersecurity to build safer systems, with the clarity of someone who spent three years translating technology for people.",
     ctaProjects: "See projects",
     ctaCv: "Download résumé",
     scroll: "Scroll to explore",
@@ -44,7 +44,7 @@ export const en: Dictionary = {
       sobre: "From comms to code!",
       "o-que-eu-faco": "AI and security 🔐",
       projetos: "Try the Scam Radar!",
-      trajetoria: "3 years of tech comms",
+      trajetoria: "Three years of tech comms",
       stack: "My toolbox 🛠️",
       contato: "Let's talk? 📬",
     },
@@ -62,7 +62,7 @@ export const en: Dictionary = {
     title: "From communications to technology, keeping what sets me apart.",
     paragraphs: [
       "I have a degree in Communications (Journalism) from Mackenzie and I'm studying Systems Analysis and Development at FIAP, graduating in December 2027. I'm moving into technology, focused on applied AI and cybersecurity.",
-      "In communications, I've spent 3 years serving technology and innovation clients such as Intel and Grupo OLX, translating technical topics for different audiences. That bridge between the technical side and people is what I bring to every project I build.",
+      "In communications, I've spent three years serving technology and innovation clients such as Intel and Grupo OLX, translating technical topics for different audiences. That bridge between the technical side and people is what I bring to every project I build.",
     ],
     facts: [
       { k: "Degree", v: "Journalism · Mackenzie" },
